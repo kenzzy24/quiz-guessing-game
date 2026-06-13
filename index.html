@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Guessing Game</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Quiz Guessing Game</h1>
+      <p class="subtitle">Test your knowledge - 10 questions await!</p>
+    </header>
+    <div class="score-bar">
+      <span>Question: <strong id="questionNumber">1</strong> / <strong id="totalQuestions">10</strong></span>
+      <span>Score: <strong id="score">0</strong></span>
+    </div>
+    <main id="gameArea">
+      <div class="card">
+        <p class="question-text" id="questionText">Loading...</p>
+        <div class="options" id="optionsArea"></div>
+        <div class="feedback" id="feedback"></div>
+      </div>
+    </main>
+    <div class="result-screen" id="resultScreen" style="display:none;">
+      <h2>Game Over!</h2>
+      <p id="resultMessage"></p>
+      <p class="final-score">Your Score: <span id="finalScore"></span> / 10</p>
+      <button class="btn" id="restartBtn">Play Again</button>
+    </div>
+    <footer>
+      <p>Built with HTML, CSS and JavaScript</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
